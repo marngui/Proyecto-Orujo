@@ -12,8 +12,6 @@ Por ello, este proyecto propone desarrollar un modelo matemático unidimensional
 De esta manera, el proyecto busca contribuir a la reducción del consumo energético, los costos y los impactos ambientales asociados al tratamiento de este residuo, promoviendo su valorización y la economía circular en la industria vitivinícola chilena.
 
 
-• Explicación del sistema físico modelado, con diagrama o esquema descriptivo.
-
 ## Sistema físico modelado
 
 El sistema corresponde a un secador continuo de cinta, donde una capa uniforme de orujo de uva de 1,5 cm de espesor avanza sobre una cinta transportadora y se encuentra expuesta a una corriente de aire caliente que circula por encima del material.
