@@ -10,6 +10,8 @@ Sin embargo, el orujo posee un importante potencial de valorización para la ela
 Por ello, este proyecto propone desarrollar un modelo matemático unidimensional y transiente del secado convectivo de orujo de uva en un secador continuo de cinta, considerando la transferencia simultánea de calor y masa. El modelo busca predecir la evolución de la humedad y temperatura del material, determinar el tiempo necesario para alcanzar una humedad final del 10 % en base húmeda y estimar los requerimientos del secador.
 
 De esta manera, el proyecto busca contribuir a la reducción del consumo energético, los costos y los impactos ambientales asociados al tratamiento de este residuo, promoviendo su valorización y la economía circular en la industria vitivinícola chilena.
+
+
 • Explicación del sistema físico modelado, con diagrama o esquema descriptivo.
 • Descripción del método numérico utilizado en profundidad.
 • Análisis de independencia de grilla que justifique la discretización utilizada.
