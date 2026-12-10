@@ -12,32 +12,34 @@ Por ello, este proyecto propone desarrollar un modelo matemático unidimensional
 De esta manera, el proyecto busca contribuir a la reducción del consumo energético, los costos y los impactos ambientales asociados al tratamiento de este residuo, promoviendo su valorización y la economía circular en la industria vitivinícola chilena.
 
 
+
 ## Sistema físico modelado
 
-El sistema corresponde a un secador continuo de cinta, donde una capa uniforme de orujo de uva de 1,5 cm de espesor avanza sobre una cinta transportadora y se encuentra expuesta a una corriente de aire caliente que circula por encima del material.
+El sistema corresponde a un secador continuo de cinta, en el cual una capa de orujo de uva de 1,5 cm de espesor se distribuye uniformemente sobre una cinta transportadora y se expone a una corriente de aire caliente que circula por encima del material.
 
-Durante el proceso, el aire transfiere calor por convección hacia la superficie del orujo. En el interior de la capa, el calor se transporta por conducción y la humedad mediante difusión efectiva, siguiendo la ley de Fick. El agua se evapora únicamente en la superficie expuesta al aire, mientras que la cinta transportadora se considera impermeable y adiabática, por lo que no permite transferencia de masa ni calor a través de la base.
+Durante el secado ocurren simultáneamente fenómenos de transferencia de calor y masa:
 
-El modelo es unidimensional y transiente, considerando únicamente las variaciones de temperatura T(z,t) y humedad X(z,t) a través del espesor de la capa, en la dirección perpendicular a la cinta (z). La posición z = 0 corresponde a la base y z = L a la superficie expuesta al aire caliente.
+- **Transferencia de calor:** el aire caliente entrega energía a la superficie del orujo mediante convección. En el interior de la capa, el calor se transporta por conducción.
+- **Transferencia de masa:** la humedad se desplaza desde el interior del orujo hacia la superficie mediante difusión efectiva, siguiendo la ley de Fick.
+- **Evaporación superficial:** el agua se evapora únicamente en la superficie expuesta al aire. Este proceso consume calor latente y acopla los balances de masa y energía.
 
-Una porción de orujo avanza a velocidad constante v_c, de modo que su posición en el secador se expresa como x = v_c·t. El tiempo necesario para alcanzar la humedad objetivo corresponde al tiempo de residencia, utilizado posteriormente para dimensionar el secador.
+Para representar estos fenómenos, se utiliza un modelo unidimensional (1-D) y transiente, donde la temperatura T(z,t) y el contenido de humedad X(z,t) varían con el tiempo y a través del espesor de la capa.
+
+La coordenada z se define perpendicularmente a la cinta, de modo que:
+
+- **z = 0:** base del orujo en contacto con la cinta, considerada impermeable y adiabática. No existe transferencia de calor ni masa a través de esta frontera.
+- **z = L:** superficie superior del orujo, expuesta al aire caliente, donde ocurren la convección de calor y la evaporación del agua.
+
+El aire de secado se caracteriza por su temperatura (Tₐ), humedad (Y∞) y velocidad (u), consideradas constantes durante el proceso.
+
+Como la cinta avanza a velocidad constante (v_c), la posición de una porción de orujo en el secador está dada por x = v_c·t. El tiempo necesario para alcanzar la humedad objetivo del 10 % en base húmeda corresponde al tiempo de residencia (τ), que permite dimensionar el largo de la cinta y el área de transferencia requerida.
 
 ### Esquema del sistema físico
 
-```mermaid
-flowchart TB
-    A["Aire caliente: Tₐ, Y∞, velocidad u"]
-    B["Superficie del orujo (z = L)"]
-    C["Capa de orujo — L = 1,5 cm"]
-    D["Cinta impermeable y adiabática (z = 0)"]
-    E["Avance de la cinta: x = v_c · t"]
+![Esquema del sistema físico de secado continuo de orujo de uva](esquema_secado.png)
 
-    A -->|"Convección de calor"| B
-    B -->|"Conducción de calor y difusión interna de humedad"| C
-    C --- D
-    D --> E
-    B -->|"Evaporación de agua"| F["Vapor de agua hacia el aire"]
-```
+*Figura 1. Representación del modelo unidimensional y transiente del secado de orujo de uva en una cinta transportadora. Se muestran la transferencia convectiva de calor, la conducción y difusión internas, la evaporación superficial y las condiciones físicas de la base.*
+
 
 
 • Descripción del método numérico utilizado en profundidad.
