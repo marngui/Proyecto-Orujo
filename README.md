@@ -14,6 +14,34 @@ De esta manera, el proyecto busca contribuir a la reducción del consumo energé
 
 • Explicación del sistema físico modelado, con diagrama o esquema descriptivo.
 
+## Sistema físico modelado
+
+El sistema corresponde a un secador continuo de cinta, donde una capa uniforme de orujo de uva de 1,5 cm de espesor avanza sobre una cinta transportadora y se encuentra expuesta a una corriente de aire caliente que circula por encima del material.
+
+Durante el proceso, el aire transfiere calor por convección hacia la superficie del orujo. En el interior de la capa, el calor se transporta por conducción y la humedad mediante difusión efectiva, siguiendo la ley de Fick. El agua se evapora únicamente en la superficie expuesta al aire, mientras que la cinta transportadora se considera impermeable y adiabática, por lo que no permite transferencia de masa ni calor a través de la base.
+
+El modelo es unidimensional y transiente, considerando únicamente las variaciones de temperatura T(z,t) y humedad X(z,t) a través del espesor de la capa, en la dirección perpendicular a la cinta (z). La posición z = 0 corresponde a la base y z = L a la superficie expuesta al aire caliente.
+
+Una porción de orujo avanza a velocidad constante v_c, de modo que su posición en el secador se expresa como x = v_c·t. El tiempo necesario para alcanzar la humedad objetivo corresponde al tiempo de residencia, utilizado posteriormente para dimensionar el secador.
+
+### Esquema del sistema físico
+
+```mermaid
+flowchart TB
+    A["Aire caliente: Tₐ, Y∞, velocidad u"]
+    B["Superficie del orujo (z = L)"]
+    C["Capa de orujo — L = 1,5 cm"]
+    D["Cinta impermeable y adiabática (z = 0)"]
+    E["Avance de la cinta: x = v_c · t"]
+
+    A -->|"Convección de calor"| B
+    B -->|"Conducción de calor y difusión interna de humedad"| C
+    C --- D
+    D --> E
+    B -->|"Evaporación de agua"| F["Vapor de agua hacia el aire"]
+```
+
+
 • Descripción del método numérico utilizado en profundidad.
 
 • Análisis de independencia de grilla que justifique la discretización utilizada.
