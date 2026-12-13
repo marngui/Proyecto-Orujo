@@ -88,9 +88,6 @@ En el interior de la capa ocurre conducción de calor y difusión de humedad en 
 **Figura 1.** Esquema del secado continuo de orujo de uva en cinta transportadora. Se muestran el aire caliente incidente, la transferencia convectiva de calor, la conducción interna de calor, la difusión de humedad, la evaporación superficial, el dominio \(0 \leq z \leq L\) y el movimiento de la cinta.
 
 
-*Figura 1. Representación del modelo unidimensional y transiente del secado de orujo de uva en una cinta transportadora. Se muestran la transferencia convectiva de calor, la conducción y difusión internas, la evaporación superficial y las condiciones físicas de la base.*
-
-
 
 • Descripción del método numérico utilizado en profundidad.
 
