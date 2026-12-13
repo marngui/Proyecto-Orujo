@@ -59,12 +59,7 @@ $$
 **En la superficie ($z=L$):** se considera evaporación del agua y transferencia convectiva de calor con el aire.
 
 $$
--\rho_sD_{\mathrm{eff}}
-\left.\frac{\partial X}{\partial z}\right|_{z=L}
-=
-\dot m''_{\mathrm{evap}}
-=
-k_Y(Y^*-Y_\infty)
+-\rho_sD_{\mathrm{eff}} \left.\frac{\partial X}{\partial z}\right|_{z=L}=\dot m''_{\mathrm{evap}}=k_Y(Y^*-Y_\infty)
 $$
 
 $$
