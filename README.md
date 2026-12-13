@@ -33,9 +33,7 @@ $$
 **Conservación de energía (conducción de calor):**
 
 $$
-\rho_s(c_{ps}+Xc_{pw})\frac{\partial T}{\partial t}
-=
-k\frac{\partial^2 T}{\partial z^2}
+\rho_s(c_{ps}+Xc_{pw})\frac{\partial T}{\partial t} = k\frac{\partial^2 T}{\partial z^2}
 $$
 
 Donde $D_{\mathrm{eff}}$ es la difusividad efectiva de humedad, $\rho_s$ es la masa de sólido seco por volumen de capa, $c_{ps}$ y $c_{pw}$ son los calores específicos de la materia seca y del agua, respectivamente, y $k$ es la conductividad térmica efectiva.
