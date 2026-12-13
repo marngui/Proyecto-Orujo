@@ -63,9 +63,7 @@ $$
 $$
 
 $$
--k\left.\frac{\partial T}{\partial z}\right|_{z=L}
-=
-h_{\mathrm{eff}}(T_s-T_a)+\lambda \dot m''_{\mathrm{evap}}
+-k\left.\frac{\partial T}{\partial z}\right|_{z=L}=h_{\mathrm{eff}}(T_s-T_a)+\lambda \dot m''_{\mathrm{evap}}
 $$
 
 ### 2.3 Supuestos del modelo
