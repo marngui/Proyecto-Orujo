@@ -3,13 +3,11 @@
 
 ## Descripción general y relevancia sustentable
 
-Chile es uno de los principales productores de vino y se estima que genera entre 130 y 280 mil toneladas de orujo de uva al año. Este residuo, compuesto por hollejos, semillas y restos de escobajo, presenta una humedad inicial de entre 60 y 74 % en base húmeda, lo que favorece su rápida degradación y puede provocar impactos ambientales si se acumula sin tratamiento.
+Chile es uno de los principales productores de vino. En 2025, la producción nacional alcanzó los 838,6 millones de litros, concentrándose cerca del 80 % en las regiones del Maule y O'Higgins [1]. Esta acttividad genera grandes cantidades de orujo de uva, un residuo compuesto por hollejos, semillas y restos de escobajo. Se estima que en Chile se producen entre 130 y 280 mil toneladas de orujo al año [2], [3].
 
-Sin embargo, el orujo posee un importante potencial de valorización para la elaboración de harinas funcionales, aceite de pepita, extractos antioxidantes y biocombustibles. Para aprovecharlo, es necesario reducir su humedad mediante un proceso de secado eficiente que permita conservar sus compuestos de interés.
+El orujo presenta una humedad inicial de entre 60 y 74 % en base húmeda, lo que favorece su rápida degradación y puede generar impactos ambientales si se acumula sin tratamiento [4]–[6]. Sin embargo, también contiene compuestos valiosos que pueden aprovecharse para producir harinas funcionales, aceites, extractos antioxidantes y biocombustibles. Para facilitar su conservación y posterior valorización es necesario reducir su humedad mediante un proceso de secado eficiente, procurando minimizar el consumo energético y preservar sus compuestos bioactivos.
 
-Por ello, este proyecto propone desarrollar un modelo matemático unidimensional y transiente del secado convectivo de orujo de uva en un secador continuo de cinta, considerando la transferencia simultánea de calor y masa. El modelo busca predecir la evolución de la humedad y temperatura del material, determinar el tiempo necesario para alcanzar una humedad final del 10 % en base húmeda y estimar los requerimientos del secador.
-
-De esta manera, el proyecto busca contribuir a la reducción del consumo energético, los costos y los impactos ambientales asociados al tratamiento de este residuo, promoviendo su valorización y la economía circular en la industria vitivinícola chilena.
+En este contexto, el proyecto desarrolla un modelo matemático unidimensional y transiente del secado convectivo de orujo de uva sobre la cinta de un secador continuo. El modelo considera la transferencia simultánea de calor y masa para predecir la evolución de la temperatura y humedad del material, determinar el tiempo necesario para alcanzar una humedad final del 10 % en base húmeda y estimar los requerimientos del secador. De esta manera, se busca contribuir al aprovechamiento de residuos vitivinícolas y promover procesos más eficientes y sustentables, en línea con los principios de economía circular.
 
 
 
