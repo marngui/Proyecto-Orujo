@@ -12,7 +12,7 @@ En este contexto, el proyecto desarrolla un modelo matemático unidimensional y 
 
 ## 2. Sistema físico modelado
 
-El sistema consiste en un secador continuo de cinta sobre el cual se distribuye uniformemente una capa de orujo de uva de 1,5 cm de espesor. Desde la parte superior incide perpendicularmente una corriente de aire caliente, que proporciona la energía necesaria para evaporar la humedad del material. Esta configuración toma como referencia el secado experimental de orujo de uva realizado por Teles et al. [4].
+El sistema consiste en un secador continuo de cinta sobre el cual se distribuye uniformemente una capa de orujo de uva de 1,5 cm de espesor. Desde la parte superior incide una corriente de aire caliente, que proporciona la energía necesaria para evaporar la humedad del material. Esta configuración toma como referencia el secado experimental de orujo de uva realizado por Teles et al. [4].
 
 Durante el proceso ocurren tres fenómenos principales:
 
@@ -20,56 +20,60 @@ Durante el proceso ocurren tres fenómenos principales:
 - **Difusión de humedad y conducción de calor:** el agua se transporta desde el interior hacia la superficie por difusión efectiva, mientras que el calor se distribuye dentro de la capa mediante conducción.
 - **Evaporación superficial:** el agua que llega a la superficie se evapora y es transportada hacia el aire, consumiendo calor latente.
 
-Se utiliza un modelo unidimensional y transiente, considerando únicamente las variaciones de temperatura \(T(z,t)\) y humedad \(X(z,t)\) a través del espesor de la capa. El dominio se define como \(0\leq z\leq L\), donde \(z=0\) corresponde a la cinta y \(z=L\) a la superficie expuesta al aire.
+Se utiliza un modelo unidimensional y transiente, considerando únicamente las variaciones de temperatura $T(z,t)$ y humedad $X(z,t)$ a través del espesor de la capa. El dominio se define como $0 \leq z \leq L$, donde $z=0$ corresponde a la cinta y $z=L$ a la superficie expuesta al aire.
 
 ### 2.1 Ecuaciones gobernantes
 
 **Conservación de masa (segunda ley de Fick):**
 
-\[
+$$
 \frac{\partial X}{\partial t}=D_{\mathrm{eff}}\frac{\partial^2X}{\partial z^2}
-\]
+$$
 
 **Conservación de energía (conducción de calor):**
 
-\[
+$$
 \rho_s(c_{ps}+Xc_{pw})\frac{\partial T}{\partial t}
-=k\frac{\partial^2T}{\partial z^2}
-\]
+=
+k\frac{\partial^2T}{\partial z^2}
+$$
 
-Donde \(D_{\mathrm{eff}}\) es la difusividad efectiva de humedad, \(\rho_s\) es la masa de sólido seco por volumen de capa, \(c_{ps}\) y \(c_{pw}\) son los calores específicos de la materia seca y del agua, respectivamente, y \(k\) es la conductividad térmica efectiva.
+Donde $D_{\mathrm{eff}}$ es la difusividad efectiva de humedad, $\rho_s$ es la masa de sólido seco por volumen de capa, $c_{ps}$ y $c_{pw}$ son los calores específicos de la materia seca y del agua, respectivamente, y $k$ es la conductividad térmica efectiva.
 
 ### 2.2 Condiciones iniciales y de borde
 
 **Condiciones iniciales:** al comenzar el secado, la temperatura y la humedad del orujo son uniformes.
 
-\[
-T(z,0)=T_0,\qquad X(z,0)=X_0
-\]
+$$
+T(z,0)=T_0
+\qquad
+X(z,0)=X_0
+$$
 
-**En la base (\(z=0\)):** la cinta se considera impermeable y adiabática, por lo que no existe flujo de masa ni calor.
+**En la base ($z=0$):** la cinta se considera impermeable y adiabática, por lo que no existe flujo de masa ni calor.
 
-\[
+$$
 \left.\frac{\partial X}{\partial z}\right|_{z=0}=0
 \qquad
 \left.\frac{\partial T}{\partial z}\right|_{z=0}=0
-\]
+$$
 
-**En la superficie (\(z=L\)):** se considera evaporación del agua y transferencia convectiva de calor con el aire.
+**En la superficie ($z=L$):** se considera evaporación del agua y transferencia convectiva de calor con el aire.
 
-\[
+$$
 -\rho_sD_{\mathrm{eff}}
 \left.\frac{\partial X}{\partial z}\right|_{z=L}
-=\dot m''_{\mathrm{evap}}
-=k_Y(Y^*-Y_\infty)
-\]
+=
+\dot m''_{\mathrm{evap}}
+=
+k_Y(Y^*-Y_\infty)
+$$
 
-\[
+$$
 -k\left.\frac{\partial T}{\partial z}\right|_{z=L}
-=h_{\mathrm{eff}}(T_s-T_a)+\lambda\dot m''_{\mathrm{evap}}
-\]
-
-Donde \(h_{\mathrm{eff}}\) y \(k_Y\) son los coeficientes convectivos de calor y masa, \(Y^*\) representa la humedad del aire en equilibrio con la superficie, \(Y_\infty\) la humedad del aire de secado y \(\lambda\) el calor latente de vaporización.
+=
+h_{\mathrm{eff}}(T_s-T_a)+\lambda \dot m''_{\mathrm{evap}}
+$$
 
 ### 2.3 Supuestos del modelo
 
