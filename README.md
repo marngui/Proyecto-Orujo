@@ -80,12 +80,11 @@ $$
 
 ## 3. Esquema del sistema físico
 
-La Figura 1 representa el sistema físico modelado y permite identificar la dirección del flujo de aire, los mecanismos de transferencia de calor y masa, el dominio unidimensional y las condiciones iniciales y de borde consideradas.
+La Figura 1 presenta el sistema físico considerado en el modelo. Se muestra la dirección del aire caliente que incide perpendicularmente sobre el orujo y su salida lateral, junto con los mecanismos de transferencia de calor y masa, el dominio unidimensional y las condiciones iniciales y de borde.
 
 ![Esquema del sistema físico de secado continuo de orujo de uva](Esquema_secado_completo.png)
 
-**Figura 1.** Esquema del secado continuo de orujo de uva en cinta transportadora. Se muestran el aire caliente incidente, la transferencia convectiva de calor, la conducción interna de calor, la difusión de humedad, la evaporación superficial, el dominio  $0 \leq z \leq L$ y el movimiento de la cinta.
-
+**Figura 1.** Esquema del secador continuo de cinta con una capa de orujo de 1,5 cm de espesor. Se representan el flujo de aire, la convección de calor, la difusión de humedad, la conducción térmica, la evaporación superficial y el movimiento de la cinta transportadora.
 
 
 • Descripción del método numérico utilizado en profundidad.
