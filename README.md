@@ -83,9 +83,11 @@ $$
 La Figura 1 muestra el sistema físico modelado. Se considera una capa de orujo de uva de espesor \(L=1{,}5\ \text{cm}\), distribuida sobre una cinta transportadora impermeable y adiabática. Sobre la superficie del material incide una corriente de aire caliente caracterizada por su temperatura \(T_a\), velocidad \(u\) y humedad \(Y_\infty\).
 
 En el interior de la capa ocurre conducción de calor y difusión de humedad en la dirección perpendicular a la cinta, por lo que se utiliza un modelo unidimensional y transiente en \(z\). En la superficie superior (\(z=L\)) ocurre transferencia convectiva de calor desde el aire al orujo y evaporación de agua hacia el aire. En la base (\(z=0\)) no existe flujo de calor ni de masa, debido a que la cinta se considera adiabática e impermeable. Las condiciones iniciales del modelo son temperatura y humedad uniformes, dadas por \(T(z,0)=T_0\) y \(X(z,0)=X_0\).
+
+
 ![Esquema del sistema físico de secado continuo de orujo de uva](Esquema_secado_completo.png)
 
-**Figura 1.** Esquema del secado continuo de orujo de uva en cinta transportadora. Se muestran el aire caliente incidente, la transferencia convectiva de calor, la conducción interna de calor, la difusión de humedad, la evaporación superficial, el dominio \(0 \leq z \leq L\) y el movimiento de la cinta.
+**Figura 1.** Esquema del secado continuo de orujo de uva en cinta transportadora. Se muestran el aire caliente incidente, la transferencia convectiva de calor, la conducción interna de calor, la difusión de humedad, la evaporación superficial, el dominio  $0 \leq z \leq L$ y el movimiento de la cinta.
 
 
 
