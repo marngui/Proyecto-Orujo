@@ -12,26 +12,78 @@ En este contexto, el proyecto desarrolla un modelo matemático unidimensional y 
 
 
 ## Sistema físico modelado
+## 2. Sistema físico modelado
 
-El sistema corresponde a un secador continuo de cinta, en el cual una capa de orujo de uva de 1,5 cm de espesor se distribuye uniformemente sobre una cinta transportadora y se expone a una corriente de aire caliente que circula por encima del material.
+El sistema consiste en un secador continuo de cinta sobre el cual se distribuye uniformemente una capa de orujo de uva de 1,5 cm de espesor. Desde la parte superior incide perpendicularmente una corriente de aire caliente, que proporciona la energía necesaria para evaporar la humedad del material. Esta configuración toma como referencia el secado experimental de orujo de uva realizado por Teles et al. [4].
 
-Durante el secado ocurren simultáneamente fenómenos de transferencia de calor y masa:
+Durante el proceso ocurren tres fenómenos principales:
 
-- **Transferencia de calor:** el aire caliente entrega energía a la superficie del orujo mediante convección. En el interior de la capa, el calor se transporta por conducción.
-- **Transferencia de masa:** la humedad se desplaza desde el interior del orujo hacia la superficie mediante difusión efectiva, siguiendo la ley de Fick.
-- **Evaporación superficial:** el agua se evapora únicamente en la superficie expuesta al aire. Este proceso consume calor latente y acopla los balances de masa y energía.
+- **Convección de calor:** el aire caliente transfiere energía hacia la superficie del orujo.
+- **Difusión de humedad y conducción de calor:** el agua se transporta desde el interior hacia la superficie por difusión efectiva, mientras que el calor se distribuye dentro de la capa mediante conducción.
+- **Evaporación superficial:** el agua que llega a la superficie se evapora y es transportada hacia el aire, consumiendo calor latente.
 
-Para representar estos fenómenos, se utiliza un modelo unidimensional (1-D) y transiente, donde la temperatura T(z,t) y el contenido de humedad X(z,t) varían con el tiempo y a través del espesor de la capa.
+Se utiliza un modelo unidimensional y transiente, considerando únicamente las variaciones de temperatura \(T(z,t)\) y humedad \(X(z,t)\) a través del espesor de la capa. El dominio se define como \(0\leq z\leq L\), donde \(z=0\) corresponde a la cinta y \(z=L\) a la superficie expuesta al aire.
 
-La coordenada z se define perpendicularmente a la cinta, de modo que:
+### 2.1 Ecuaciones gobernantes
 
-- **z = 0:** base del orujo en contacto con la cinta, considerada impermeable y adiabática. No existe transferencia de calor ni masa a través de esta frontera.
-- **z = L:** superficie superior del orujo, expuesta al aire caliente, donde ocurren la convección de calor y la evaporación del agua.
+**Conservación de masa (segunda ley de Fick):**
 
-El aire de secado se caracteriza por su temperatura (Tₐ), humedad (Y∞) y velocidad (u), consideradas constantes durante el proceso.
+\[
+\frac{\partial X}{\partial t}=D_{\mathrm{eff}}\frac{\partial^2X}{\partial z^2}
+\]
 
-Como la cinta avanza a velocidad constante (v_c), la posición de una porción de orujo en el secador está dada por x = v_c·t. El tiempo necesario para alcanzar la humedad objetivo del 10 % en base húmeda corresponde al tiempo de residencia (τ), que permite dimensionar el largo de la cinta y el área de transferencia requerida.
+**Conservación de energía (conducción de calor):**
 
+\[
+\rho_s(c_{ps}+Xc_{pw})\frac{\partial T}{\partial t}
+=k\frac{\partial^2T}{\partial z^2}
+\]
+
+Donde \(D_{\mathrm{eff}}\) es la difusividad efectiva de humedad, \(\rho_s\) es la masa de sólido seco por volumen de capa, \(c_{ps}\) y \(c_{pw}\) son los calores específicos de la materia seca y del agua, respectivamente, y \(k\) es la conductividad térmica efectiva.
+
+### 2.2 Condiciones iniciales y de borde
+
+**Condiciones iniciales:** al comenzar el secado, la temperatura y la humedad del orujo son uniformes.
+
+\[
+T(z,0)=T_0,\qquad X(z,0)=X_0
+\]
+
+**En la base (\(z=0\)):** la cinta se considera impermeable y adiabática, por lo que no existe flujo de masa ni calor.
+
+\[
+\left.\frac{\partial X}{\partial z}\right|_{z=0}=0
+\qquad
+\left.\frac{\partial T}{\partial z}\right|_{z=0}=0
+\]
+
+**En la superficie (\(z=L\)):** se considera evaporación del agua y transferencia convectiva de calor con el aire.
+
+\[
+-\rho_sD_{\mathrm{eff}}
+\left.\frac{\partial X}{\partial z}\right|_{z=L}
+=\dot m''_{\mathrm{evap}}
+=k_Y(Y^*-Y_\infty)
+\]
+
+\[
+-k\left.\frac{\partial T}{\partial z}\right|_{z=L}
+=h_{\mathrm{eff}}(T_s-T_a)+\lambda\dot m''_{\mathrm{evap}}
+\]
+
+Donde \(h_{\mathrm{eff}}\) y \(k_Y\) son los coeficientes convectivos de calor y masa, \(Y^*\) representa la humedad del aire en equilibrio con la superficie, \(Y_\infty\) la humedad del aire de secado y \(\lambda\) el calor latente de vaporización.
+
+### 2.3 Supuestos del modelo
+
+- El orujo se considera un medio homogéneo equivalente.
+- El transporte de calor y humedad es unidimensional, perpendicular a la cinta.
+- La temperatura y humedad iniciales son uniformes.
+- La temperatura, humedad y velocidad del aire se mantienen constantes.
+- La humedad se transporta internamente por difusión efectiva y el calor por conducción.
+- La evaporación ocurre únicamente en la superficie expuesta.
+- Se consideran propiedades físicas constantes y se desprecia la contracción de la capa.
+- Se desprecia la radiación y no se consideran reacciones químicas.
+- La cinta es impermeable y adiabática.
 ### Esquema del sistema físico
 
 ![Esquema del sistema físico de secado continuo de orujo de uva](esquema_secado.png)
