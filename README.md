@@ -79,7 +79,7 @@ $$
 - La cinta es impermeable y adiabática.
 ### Esquema del sistema físico
 
-![Esquema del sistema físico de secado continuo de orujo de uva](esquema_secado.png)
+![Esquema del sistema físico de secado continuo de orujo de uva](Esquema_secado_completo.png)
 
 *Figura 1. Representación del modelo unidimensional y transiente del secado de orujo de uva en una cinta transportadora. Se muestran la transferencia convectiva de calor, la conducción y difusión internas, la evaporación superficial y las condiciones físicas de la base.*
 
