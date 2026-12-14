@@ -153,3 +153,31 @@ En cada paso temporal se calculan los nuevos perfiles mediante FTCS, se aplican 
 
 Finalmente, se obtienen el tiempo de secado, la curva de humedad media, la temperatura superficial y los perfiles espaciales de humedad y temperatura.
 
+
+## 5. Análisis de independencia de grilla
+
+Para evaluar la influencia de la discretización espacial, se realizaron simulaciones con 10, 20, 40 y 80 intervalos, manteniendo constantes las propiedades del material y las condiciones de operación.
+
+La variable de comparación fue el tiempo de secado (τ), definido como el tiempo necesario para alcanzar una humedad media de 0,111 kg agua/kg sólido seco.
+
+Se adoptó como criterio de independencia de grilla una variación relativa inferior al 1 % entre refinamientos sucesivos, calculada mediante:
+
+$$
+\varepsilon =
+\frac{|\tau_{2N}-\tau_N|}{\tau_{2N}}\times100
+$$
+
+**Tabla 1. Análisis de independencia de grilla para el secado a 60 °C.**
+
+| Intervalos (N) | Δz (mm) | Tiempo de secado (h) | Variación relativa (%) |
+|---|---|---|---|
+| 10 | 1,5000 | 5,5655 | — |
+| 20 | 0,7500 | 5,5832 | 0,316 |
+| 40 | 0,3750 | 5,5932 | 0,180 |
+| 80 | 0,1875 | 5,5986 | 0,095 |
+
+Los resultados muestran que el tiempo de secado presenta diferencias cada vez menores al refinar la malla. Entre 20 y 40 intervalos, la variación relativa es de apenas 0,180 %, inferior al criterio del 1 %.
+
+Por lo tanto, se seleccionó una discretización de **20 intervalos (21 nodos)**, con un espaciamiento de 0,75 mm, ya que permite obtener un tiempo de secado suficientemente independiente de la grilla, reduciendo el costo computacional.
+
+
