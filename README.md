@@ -176,8 +176,7 @@ $$
 | 40 | 0,3750 | 5,5932 | 0,180 |
 | 80 | 0,1875 | 5,5986 | 0,095 |
 
-Los resultados muestran que el tiempo de secado presenta diferencias cada vez menores al refinar la malla. Entre 20 y 40 intervalos, la variación relativa es de apenas 0,180 %, inferior al criterio del 1 %.
+Los resultados muestran una disminución progresiva de las variaciones relativas al refinar la malla. Todas las comparaciones presentan diferencias inferiores al criterio de convergencia del 1 %, incluso entre 10 y 20 intervalos (0,316 %). Sin embargo, se seleccionaron 20 intervalos (21 nodos), con un espaciamiento de 0,75 mm, para obtener una mayor resolución espacial de los perfiles de humedad sin aumentar significativamente el costo computacional.
 
-Por lo tanto, se seleccionó una discretización de **20 intervalos (21 nodos)**, con un espaciamiento de 0,75 mm, ya que permite obtener un tiempo de secado suficientemente independiente de la grilla, reduciendo el costo computacional.
 
 
