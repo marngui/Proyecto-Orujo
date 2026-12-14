@@ -217,3 +217,8 @@ Muestran la evolución espacial de la temperatura en distintos instantes, eviden
 Los resultados contribuyen a evaluar el secado del orujo como etapa previa a su valorización. La estimación del tiempo de residencia permite orientar el dimensionamiento preliminar de secadores continuos, mientras que el seguimiento de la temperatura ayuda a evaluar condiciones de operación compatibles con la conservación de compuestos de interés.
 
 Esta información puede apoyar el desarrollo de alternativas para aprovechar residuos vitivinícolas en Chile, favoreciendo su transformación en productos de mayor valor agregado.
+
+## 8. Declaración de uso de inteligencia artificial
+
+Durante el desarrollo del proyecto se utilizaron herramientas de inteligencia artificial, incluyendo ChatGPT y Claude, como apoyo para la organización de la documentación, revisión de redacción, búsqueda de bibliografía y asistencia en aspectos de programación. El equipo revisó los contenidos y resultados obtenidos, manteniendo la responsabilidad sobre las decisiones de modelación, la implementación numérica y las conclusiones presentadas.
+
