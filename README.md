@@ -90,7 +90,7 @@ En la implementación numérica, el flujo evaporativo utilizado en el balance en
 
 La Figura 1 presenta el sistema físico considerado en el modelo. Se muestra la dirección del aire caliente que incide perpendicularmente sobre el orujo y su salida lateral, junto con los mecanismos de transferencia de calor y masa, el dominio unidimensional y las condiciones iniciales y de borde.
 
-![Esquema del sistema físico de secado continuo de orujo de uva](Esquema_secado_completo.png)
+![Esquema del sistema físico de secado continuo de orujo de uva](esquema_bueno.png)
 
 **Figura 1.** Esquema del secador continuo de cinta con una capa de orujo de 1,5 cm de espesor. Se representan el flujo de aire, la convección de calor, la difusión de humedad, la conducción térmica, la evaporación superficial y el movimiento de la cinta transportadora.
 
