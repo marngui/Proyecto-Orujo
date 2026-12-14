@@ -22,7 +22,8 @@ Durante el proceso ocurren tres fenómenos principales:
 
 Se utiliza un modelo unidimensional y transiente, considerando únicamente las variaciones de temperatura $T(z,t)$ y humedad $X(z,t)$ a través del espesor de la capa. El dominio se define como $0 \leq z \leq L$, donde $z=0$ corresponde a la cinta y $z=L$ a la superficie expuesta al aire.
 
-A continuación se presenta el esquema del proyecto (si no se ve este se encuentra en la misma carpeta de este README)
+A continuación se presenta el esquema del proyecto (si no se ve este se encuentra en la misma carpeta de este README):
+
 ![Esquema del proyecto](esquema_bueno.png)
 
 ### 2.1 Ecuaciones gobernantes
