@@ -180,3 +180,31 @@ Los resultados muestran una disminución progresiva de las variaciones relativas
 
 ## 6. Instrucciones para ejecutar el código
 
+
+## 7. Resultados y gráficos generados
+
+La simulación del secado convectivo de orujo de uva a 60 °C permite analizar la evolución de la humedad y temperatura del material. Para una capa de 1,5 cm de espesor, el modelo predice un tiempo de secado de aproximadamente **5,58 horas**, hasta alcanzar una humedad final del 10 % en base húmeda. La temperatura superficial máxima calculada es de **54,2 °C**.
+
+Los principales resultados se presentan en cuatro gráficos, generados mediante Matplotlib y disponibles en el notebook `codigo_final_orujo.ipynb`:
+
+### 7.1. Curva de secado
+
+Muestra la disminución de la humedad media del orujo con el tiempo. La pérdida de humedad es inicialmente más rápida y disminuye progresivamente, comportamiento característico de un proceso controlado por difusión interna.
+
+### 7.2. Perfiles de humedad
+
+Representan la distribución de humedad a través de los 15 mm de espesor en distintos instantes. Se observan mayores concentraciones de humedad en la base y menores valores en la superficie expuesta al aire, evidenciando los gradientes que impulsan la difusión.
+
+### 7.3. Temperatura superficial
+
+Muestra el aumento de la temperatura superficial desde aproximadamente 25 °C hasta 54,2 °C. Durante la simulación permanece por debajo del límite de referencia de 70 °C, considerado para evaluar condiciones de secado moderadas.
+
+### 7.4. Perfiles de temperatura
+
+Muestran la distribución térmica en distintos instantes. Las pequeñas diferencias de temperatura a lo largo del espesor indican que el calor se distribuye relativamente rápido por conducción, en comparación con la difusión de humedad.
+
+### 7.5. Implicancias sustentables
+
+Los resultados permiten estimar el tiempo de residencia necesario para reducir la humedad del orujo y facilitar su conservación y valorización. Esta información constituye una base para el dimensionamiento preliminar de secadores continuos y el análisis de condiciones de operación que permitan reducir tiempos de procesamiento y consumo energético, favoreciendo el aprovechamiento de residuos de la industria vitivinícola chilena.
+
+
