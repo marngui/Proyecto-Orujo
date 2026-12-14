@@ -63,11 +63,6 @@ $$
 X(L,t)=X_e=0.0186
 $$
 
-El flujo evaporativo se estima a partir del gradiente de humedad en la superficie, mediante la ley de Fick:
-
-$$
-\dot{m}''_{\mathrm{Fick}}=-\rho_s D_{\mathrm{eff}}\left.\frac{\partial X}{\partial z}\right|_{z=L}
-$$
 
 La condición de borde de energía considera el calor transferido por convección y el consumo energético asociado a la evaporación:
 
