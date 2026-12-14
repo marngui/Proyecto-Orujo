@@ -181,30 +181,39 @@ Los resultados muestran una disminución progresiva de las variaciones relativas
 ## 6. Instrucciones para ejecutar el código
 
 
+
 ## 7. Resultados y gráficos generados
 
-La simulación del secado convectivo de orujo de uva a 60 °C permite analizar la evolución de la humedad y temperatura del material. Para una capa de 1,5 cm de espesor, el modelo predice un tiempo de secado de aproximadamente **5,58 horas**, hasta alcanzar una humedad final del 10 % en base húmeda. La temperatura superficial máxima calculada es de **54,2 °C**.
+La simulación del secado convectivo de orujo de uva a 60 °C predice un tiempo de secado de **5,58 horas** para alcanzar una humedad final del 10 % en base húmeda. La temperatura superficial máxima calculada es de **54,2 °C**, inferior al límite de referencia de 70 °C.
 
-Los principales resultados se presentan en cuatro gráficos, generados mediante Matplotlib y disponibles en el notebook `codigo_final_orujo.ipynb`:
+Los gráficos fueron generados mediante Matplotlib y se encuentran disponibles en la carpeta [`resultados/`](resultados/).
 
 ### 7.1. Curva de secado
 
-Muestra la disminución de la humedad media del orujo con el tiempo. La pérdida de humedad es inicialmente más rápida y disminuye progresivamente, comportamiento característico de un proceso controlado por difusión interna.
+![Curva de secado](resultados/curva_secado.png)
+
+Muestra la disminución progresiva de la humedad media del orujo. Permite estimar el tiempo de residencia necesario para alcanzar la humedad objetivo y dimensionar preliminarmente la cinta transportadora.
 
 ### 7.2. Perfiles de humedad
 
-Representan la distribución de humedad a través de los 15 mm de espesor en distintos instantes. Se observan mayores concentraciones de humedad en la base y menores valores en la superficie expuesta al aire, evidenciando los gradientes que impulsan la difusión.
+![Perfiles de humedad](resultados/perfiles_humedad.png)
+
+Representan la distribución de humedad a través de la capa de 15 mm. Los gradientes observados muestran la importancia de la difusión interna para determinar la velocidad de secado.
 
 ### 7.3. Temperatura superficial
 
-Muestra el aumento de la temperatura superficial desde aproximadamente 25 °C hasta 54,2 °C. Durante la simulación permanece por debajo del límite de referencia de 70 °C, considerado para evaluar condiciones de secado moderadas.
+![Temperatura superficial](resultados/temperatura_superficial.png)
+
+Muestra el calentamiento del material durante el proceso. La temperatura superficial permanece bajo el límite de referencia de 70 °C, condición relevante para evaluar la conservación de los compuestos bioactivos.
 
 ### 7.4. Perfiles de temperatura
 
-Muestran la distribución térmica en distintos instantes. Las pequeñas diferencias de temperatura a lo largo del espesor indican que el calor se distribuye relativamente rápido por conducción, en comparación con la difusión de humedad.
+![Perfiles de temperatura](resultados/perfiles_temperatura.png)
+
+Muestran la evolución espacial de la temperatura en distintos instantes, evidenciando una distribución térmica relativamente uniforme a lo largo del espesor.
 
 ### 7.5. Implicancias sustentables
 
-Los resultados permiten estimar el tiempo de residencia necesario para reducir la humedad del orujo y facilitar su conservación y valorización. Esta información constituye una base para el dimensionamiento preliminar de secadores continuos y el análisis de condiciones de operación que permitan reducir tiempos de procesamiento y consumo energético, favoreciendo el aprovechamiento de residuos de la industria vitivinícola chilena.
+Los resultados contribuyen a evaluar el secado del orujo como etapa previa a su valorización. La estimación del tiempo de residencia permite orientar el dimensionamiento preliminar de secadores continuos, mientras que el seguimiento de la temperatura ayuda a evaluar condiciones de operación compatibles con la conservación de compuestos de interés.
 
-
+Esta información puede apoyar el desarrollo de alternativas para aprovechar residuos vitivinícolas en Chile, favoreciendo su transformación en productos de mayor valor agregado.
