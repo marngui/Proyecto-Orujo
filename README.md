@@ -217,13 +217,15 @@ Importante: Ambas alternativas utilizan el mismo archivo y producen los mismos r
 ### 6.3 Orden de ejecución y principales funciones
 El notebook se organiza en las siguientes etapas:
 
+
 1. **Importación de librerías**
 2. **Definición de parámetros:** definición de propiedades físicas, condiciones iniciales y parámetros de operación.
-3. **Discretización:** definición de la malla espacial (\(N\), \(\Delta z\)) y del paso temporal (\(\Delta t\)).
+3. **Discretización:** definición de la malla espacial (N, Δz) y del paso temporal (Δt).
 4. **Condiciones iniciales y almacenamiento de resultados:** se definen las condiciones iniciales de humedad y temperatura y se inicializan las variables que almacenarán la evolución temporal y los perfiles del proceso.
-1. **Simulación FTCS:** resolución de las ecuaciones mediante el método FTCS, actualizando los perfiles de humedad y temperatura hasta alcanzar la humedad promedio objetivo \\(X_f\\).
-2. **Visualización:** generación de gráficos de humedad promedio, perfiles espaciales de humedad y temperatura, y evolución de la temperatura superficial.
-3. **Independencia de grilla:** ejecución de `simular_grilla(N)`, que repite la simulación de transferencia de masa para distintas discretizaciones espaciales (\\(N=10,20,40,80\\)), permitiendo comparar los tiempos de secado y evaluar la variación de los resultados.
+5. **Simulación FTCS:** resolución de las ecuaciones mediante el método FTCS, actualizando los perfiles de humedad y temperatura hasta alcanzar la humedad promedio objetivo (Xf).
+6. **Visualización:** generación de gráficos de humedad promedio, perfiles espaciales de humedad y temperatura, y evolución de la temperatura superficial.
+7. **Independencia de grilla:** ejecución de `simular_grilla(N)`, que repite la simulación de transferencia de masa para distintas discretizaciones espaciales (N = 10, 20, 40, 80), permitiendo comparar los tiempos de secado y evaluar la variación de los resultados.
+
 
 Entre las principales funciones utilizadas se encuentran:
 - `simular_grilla(N)`, ejecuta el modelo de transferencia de masa para un número determinado de intervalos espaciales y retorna el espaciamiento de la malla y el tiempo total de secado.
