@@ -180,7 +180,64 @@ Los resultados muestran una disminución progresiva de las variaciones relativas
 
 ## 6. Instrucciones para ejecutar el código
 
+### 6.1 Requisitos de software
+Para ejecutar la simulación se requiere:
 
+- **Python:** versión 3.11 o superior (se recomienda utilizar la versión 3.12.9)
+- **Jupyter Notebook:** versión 7.5.4 para ejecutar el archivo `.ipynb`.
+- **NumPy:** versión 2.4.4, para cálculos numéricos y operaciones matriciales.
+- **Matplotlib:** versión 3.10.9, para generar los gráficos.
+
+Instalar las dependencias mediante el siguiente comando:
+
+&#x20;   pip install numpy==2.4.4 matplotlib==3.10.9 notebook==7.5.4
+
+### 6.2 Preparación y ejecución
+1. Descargar el archivo Jupyter Notebook (`.ipynb`) y guardarlo en una carpeta local.
+2. Elegir una de las siguientes alternativas para ejecutar la simulación:
+
+**Alternativa A: Jupyter Notebook**
+- Abrir una terminal y ubicarse en la carpeta donde se encuentra el archivo.
+- Iniciar Jupyter Notebook ejecutando:
+
+&#x20;      jupyter notebook
+
+- Abrir el archivo .ipynb desde la interfaz de Jupyter.
+
+**Alternativa B: Visual Studio Code (VS Code)**
+- Abrir Visual Studio Code y seleccionar File → Open Folder para abrir la carpeta donde se encuentra el archivo.
+- Instalar las extensiones Python y Jupyter, si aún no están instaladas.
+- Abrir el archivo .ipynb.
+- Seleccionar el kernel de Python correspondiente a la versión y entorno donde se instalaron las librerías necesarias.
+
+3. En cualquiera de las dos alternativas, ejecutar todas las celdas en orden, desde la primera hasta la última. Se recomienda reiniciar el kernel antes de ejecutar el notebook completo (Restart Kernel and Run All Cells).
+
+Importante: Ambas alternativas utilizan el mismo archivo y producen los mismos resultados, siempre que se utilicen las mismas versiones de Python y librerías, junto con los mismos parámetros de simulación.
+
+### 6.3 Orden de ejecución y principales funciones
+El notebook se organiza en las siguientes etapas:
+
+1. **Importación de librerías**
+2. **Definición de parámetros:** definición de propiedades físicas, condiciones iniciales y parámetros de operación.
+3. **Discretización:** definición de la malla espacial (\\(N\\), \\(\Delta z\\)) y del paso temporal (\\(\Delta t\\)).
+4. **Condiciones iniciales y almacenamiento de resultados:** se definen las condiciones iniciales de humedad y temperatura y se inicializan las variables que almacenarán la evolución temporal y los perfiles del proceso.
+1. **Simulación FTCS:** resolución de las ecuaciones mediante el método FTCS, actualizando los perfiles de humedad y temperatura hasta alcanzar la humedad promedio objetivo \\(X_f\\).
+2. **Visualización:** generación de gráficos de humedad promedio, perfiles espaciales de humedad y temperatura, y evolución de la temperatura superficial.
+3. **Independencia de grilla:** ejecución de `simular_grilla(N)`, que repite la simulación de transferencia de masa para distintas discretizaciones espaciales (\\(N=10,20,40,80\\)), permitiendo comparar los tiempos de secado y evaluar la variación de los resultados.
+
+Entre las principales funciones utilizadas se encuentran:
+- `simular_grilla(N)`, ejecuta el modelo de transferencia de masa para un número determinado de intervalos espaciales y retorna el espaciamiento de la malla y el tiempo total de secado.
+- `np.zeros()` y `np.full()`, para inicializar matrices y vectores.
+- `np.mean()`, para calcular la humedad promedio.
+- `plt.plot()`, para representar gráficamente los resultados.
+
+
+### 6.4 Reproducción de resultados
+Para reproducir los resultados se deben mantener los parámetros físicos, las condiciones iniciales y las condiciones de borde definidos en el notebook. 
+
+La ejecución debe realizarse desde la primera celda hasta la última, utilizando la opción Restart Kernel and Run All de Jupyter para garantizar que todas las variables se inicialicen correctamente y que los resultados no dependan de ejecuciones anteriores.
+
+Los resultados obtenidos incluyen el tiempo total de secado, la temperatura superficial máxima, la evolución de la humedad promedio y los perfiles espaciales de temperatura y humedad, además del análisis de independencia de grilla.
 
 ## 7. Resultados y gráficos generados
 
