@@ -1,1 +1,0 @@
-##graficos de la simulación
