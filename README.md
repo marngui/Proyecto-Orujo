@@ -219,7 +219,7 @@ El notebook se organiza en las siguientes etapas:
 
 1. **Importación de librerías**
 2. **Definición de parámetros:** definición de propiedades físicas, condiciones iniciales y parámetros de operación.
-3. **Discretización:** definición de la malla espacial (\\(N\\), \\(\Delta z\\)) y del paso temporal (\\(\Delta t\\)).
+3. **Discretización:** definición de la malla espacial (\(N\), \(\Delta z\)) y del paso temporal (\(\Delta t\)).
 4. **Condiciones iniciales y almacenamiento de resultados:** se definen las condiciones iniciales de humedad y temperatura y se inicializan las variables que almacenarán la evolución temporal y los perfiles del proceso.
 1. **Simulación FTCS:** resolución de las ecuaciones mediante el método FTCS, actualizando los perfiles de humedad y temperatura hasta alcanzar la humedad promedio objetivo \\(X_f\\).
 2. **Visualización:** generación de gráficos de humedad promedio, perfiles espaciales de humedad y temperatura, y evolución de la temperatura superficial.
