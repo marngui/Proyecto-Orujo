@@ -56,15 +56,28 @@ $$
 \left.\frac{\partial T}{\partial z}\right|_{z=0}=0
 $$
 
-**En la superficie ($z=L$):** se considera evaporación del agua y transferencia convectiva de calor con el aire.
+
+**En la superficie ($z=L$):** se considera que la humedad del orujo alcanza instantáneamente el equilibrio con el aire de secado, despreciando la resistencia externa a la transferencia de masa. Para el caso base a 60 °C se utiliza una humedad de equilibrio constante:
 
 $$
--\rho_sD_{\mathrm{eff}} \left.\frac{\partial X}{\partial z}\right|_{z=L}=\dot m''_{\mathrm{evap}}=k_Y(Y^*-Y_\infty)
+X(L,t)=X_e=0.0186
 $$
 
+El flujo evaporativo se estima a partir del gradiente de humedad en la superficie, mediante la ley de Fick:
+
 $$
--k\left.\frac{\partial T}{\partial z}\right|_{z=L}=h_{\mathrm{eff}}(T_s-T_a)+\lambda \dot m''_{\mathrm{evap}}
+\dot{m}''_{\mathrm{Fick}}=-\rho_s D_{\mathrm{eff}}\left.\frac{\partial X}{\partial z}\right|_{z=L}
 $$
+
+La condición de borde de energía considera el calor transferido por convección y el consumo energético asociado a la evaporación:
+
+$$
+-k\left.\frac{\partial T}{\partial z}\right|_{z=L}
+=h_{\mathrm{eff}}(T_s-T_a)+\lambda\dot{m}''_{\mathrm{evap}}
+$$
+
+En la implementación numérica, el flujo evaporativo utilizado en el balance energético se limita según el aporte convectivo de calor disponible.
+
 
 ### 2.3 Supuestos del modelo
 
