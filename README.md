@@ -178,5 +178,5 @@ $$
 
 Los resultados muestran una disminución progresiva de las variaciones relativas al refinar la malla. Todas las comparaciones presentan diferencias inferiores al criterio de convergencia del 1 %, incluso entre 10 y 20 intervalos (0,316 %). Sin embargo, se seleccionaron 20 intervalos (21 nodos), con un espaciamiento de 0,75 mm, para obtener una mayor resolución espacial de los perfiles de humedad sin aumentar significativamente el costo computacional.
 
-## 6 Instrucciones para ejecutar el código
+## 6. Instrucciones para ejecutar el código
 
